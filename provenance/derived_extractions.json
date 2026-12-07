@@ -1,0 +1,26 @@
+[
+  {
+    "output": "archive/results/exp3c_verified_labels.csv",
+    "source": "project_test/results/exp3c_annotate.xlsx",
+    "source_sha256": "23111b7fc078160ed8d3eb707494b0cd1061120ae5c26f17ba75cce5b026e5eb",
+    "columns": [
+      "qid",
+      "要素",
+      "条件",
+      "人工标注(1/0)"
+    ]
+  },
+  {
+    "output": "archive/results/exp4_verification_flags.csv",
+    "source": "project_test/exp4_check.xlsx",
+    "source_sha256": "0522b0e77119cf26f27e61c34f62c47ecc1b5db76a5e7df31be61ac1d62b15e3",
+    "columns": [
+      "qid",
+      "版本",
+      "自动核查",
+      "抽样",
+      "需人工核查",
+      "人工核查(1忠实/0不忠实)"
+    ]
+  }
+]

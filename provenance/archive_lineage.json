@@ -1,0 +1,468 @@
+[
+  {
+    "archived_path": "archive/code/base/README.md",
+    "sha256": "b27791c7ef27bc88769a34e2a54b4702ed28df315917eab16b68123d56dfcd4c",
+    "source_matches": [
+      "README.md",
+      "project_test/README.md",
+      "实验/README.md"
+    ]
+  },
+  {
+    "archived_path": "archive/code/base/anchors.py",
+    "sha256": "df319402e5ae0d7d31339d3f127eb05a5d99899a51cd914c05711eb3e2d4701b",
+    "source_matches": [
+      "anchors.py",
+      "project_test/anchors.py",
+      "实验/anchors.py"
+    ]
+  },
+  {
+    "archived_path": "archive/code/base/build_index.py",
+    "sha256": "21ab347a0dd453ae24b6d69ceef1607f9455d9b6c303efbac425bd1e8be1acd1",
+    "source_matches": [
+      "build_index.py",
+      "project_test/build_index.py",
+      "实验/build_index.py"
+    ]
+  },
+  {
+    "archived_path": "archive/code/base/config.py",
+    "sha256": "b50a2f51580b1c3aee253a835df934cf93b8e20db03250885b5c07a0622e69bb",
+    "source_matches": [
+      "config.py",
+      "project_test/config.py",
+      "实验/config.py"
+    ]
+  },
+  {
+    "archived_path": "archive/code/base/data_prep.py",
+    "sha256": "48f4970d8c420b1337eb5d676318b5d3fc77e4b6739aceb3ee887118c303f232",
+    "source_matches": [
+      "data_prep.py",
+      "project_test/data_prep.py",
+      "实验/data_prep.py"
+    ]
+  },
+  {
+    "archived_path": "archive/code/base/evaluate.py",
+    "sha256": "4e1e1e38c91ce764d44ed409eb2bb23ddd07eea2ec0e6675a6a0a8bec5ef2322",
+    "source_matches": [
+      "evaluate.py",
+      "project_test/evaluate.py",
+      "实验/evaluate.py"
+    ]
+  },
+  {
+    "archived_path": "archive/code/base/exp1_compare.py",
+    "sha256": "eff8baf6659ec5f55f1cfecadfc9b156f39263d64608b79d36a92f564aa9ff16",
+    "source_matches": [
+      "exp1_compare.py",
+      "project_test/exp1_compare.py",
+      "实验/exp1_compare.py"
+    ]
+  },
+  {
+    "archived_path": "archive/code/base/exp2_anchor.py",
+    "sha256": "4704e93c52c56e864e59c0f4279a8968d402cae5c3d4359db2e582ba281ead79",
+    "source_matches": [
+      "exp2_anchor.py",
+      "project_test/exp2_anchor.py",
+      "实验/exp2_anchor.py"
+    ]
+  },
+  {
+    "archived_path": "archive/code/base/exp3_perturb.py",
+    "sha256": "fb478e30e8759dbbb25f3e71f546cf22e41f0ffc8155e4153847fcde1603276f",
+    "source_matches": [
+      "exp3_perturb.py",
+      "project_test/exp3_perturb.py",
+      "实验/exp3_perturb.py"
+    ]
+  },
+  {
+    "archived_path": "archive/code/base/exp4_paraphrase.py",
+    "sha256": "6e554c58804d36d866c53f355a813243136c7259197b59fcbe0f4d8029145ecc",
+    "source_matches": [
+      "exp4_paraphrase.py",
+      "实验/exp4_paraphrase.py"
+    ]
+  },
+  {
+    "archived_path": "archive/code/base/exp5_export_cases.py",
+    "sha256": "7acdc06358b6cb97b5b09ce9178d3e52ae10637207e967ab739a048ee0c5c19e",
+    "source_matches": [
+      "exp5_export_cases.py",
+      "project_test/exp5_export_cases.py",
+      "实验/exp5_export_cases.py"
+    ]
+  },
+  {
+    "archived_path": "archive/code/base/inspect_data.py",
+    "sha256": "f2b9ccf67e6cc6db207a9d75c1efe0a154c8f3b04a68dcdf1b9003649e147cb3",
+    "source_matches": [
+      "inspect_data.py",
+      "project_test/inspect_data.py",
+      "实验/inspect_data.py"
+    ]
+  },
+  {
+    "archived_path": "archive/code/base/requirements.txt",
+    "sha256": "a4b3616a954eea3c0e377348c0810e3480a8e2ff3c18b4013e7de58d46ce89a8",
+    "source_matches": [
+      "project_test/requirements.txt",
+      "requirements.txt",
+      "实验/requirements.txt"
+    ]
+  },
+  {
+    "archived_path": "archive/code/base/retrievers.py",
+    "sha256": "a0650d2456ae105222c938d5842b6276966482d02434979eef48b5cbb294508d",
+    "source_matches": [
+      "project_test/retrievers.py",
+      "retrievers.py",
+      "实验/retrievers.py"
+    ]
+  },
+  {
+    "archived_path": "archive/code/base/run_all.sh",
+    "sha256": "5d6da9ecf6428e67c432bbb009055813dbc400f07e69fc57a7e9ed318411f7c4",
+    "source_matches": [
+      "project_test/run_all.sh",
+      "run_all.sh",
+      "实验/run_all.sh"
+    ]
+  },
+  {
+    "archived_path": "archive/code/base/search_runner.py",
+    "sha256": "549bdc7ac18e9aa9363b9ca695812c1037d7842331b9716f35f65612365ae49f",
+    "source_matches": [
+      "project_test/search_runner.py",
+      "search_runner.py",
+      "实验/search_runner.py"
+    ]
+  },
+  {
+    "archived_path": "archive/code/project_test/README.md",
+    "sha256": "b27791c7ef27bc88769a34e2a54b4702ed28df315917eab16b68123d56dfcd4c",
+    "source_matches": [
+      "README.md",
+      "project_test/README.md",
+      "实验/README.md"
+    ]
+  },
+  {
+    "archived_path": "archive/code/project_test/anchors.py",
+    "sha256": "df319402e5ae0d7d31339d3f127eb05a5d99899a51cd914c05711eb3e2d4701b",
+    "source_matches": [
+      "anchors.py",
+      "project_test/anchors.py",
+      "实验/anchors.py"
+    ]
+  },
+  {
+    "archived_path": "archive/code/project_test/build_index.py",
+    "sha256": "21ab347a0dd453ae24b6d69ceef1607f9455d9b6c303efbac425bd1e8be1acd1",
+    "source_matches": [
+      "build_index.py",
+      "project_test/build_index.py",
+      "实验/build_index.py"
+    ]
+  },
+  {
+    "archived_path": "archive/code/project_test/c3rd_check.py",
+    "sha256": "ab49051a66a53b9062e0cfafe2e21c4767dfa7a94c3ea9e66ff28d7934d3b94e",
+    "source_matches": [
+      "project_test/c3rd_check.py"
+    ]
+  },
+  {
+    "archived_path": "archive/code/project_test/c3rd_check2.py",
+    "sha256": "4fce9f7f91a3ef21cc894b8f560e1363ef868f2ffb5bae4dd461620e1df8c1fa",
+    "source_matches": [
+      "project_test/c3rd_check2.py"
+    ]
+  },
+  {
+    "archived_path": "archive/code/project_test/c3rd_peek.py",
+    "sha256": "cd4807a2d4c5fa22d0bea7d5dc9271fe72d44d262fd49f416e9b42031e8223a3",
+    "source_matches": [
+      "project_test/c3rd_peek.py"
+    ]
+  },
+  {
+    "archived_path": "archive/code/project_test/c3rd_prep.py",
+    "sha256": "0a633d5a4bddddb59888ec5d1be00703061cbc3c0720d043d51c95aee2fe331d",
+    "source_matches": [
+      "project_test/c3rd_prep.py"
+    ]
+  },
+  {
+    "archived_path": "archive/code/project_test/config.py",
+    "sha256": "b50a2f51580b1c3aee253a835df934cf93b8e20db03250885b5c07a0622e69bb",
+    "source_matches": [
+      "config.py",
+      "project_test/config.py",
+      "实验/config.py"
+    ]
+  },
+  {
+    "archived_path": "archive/code/project_test/data_prep.py",
+    "sha256": "48f4970d8c420b1337eb5d676318b5d3fc77e4b6739aceb3ee887118c303f232",
+    "source_matches": [
+      "data_prep.py",
+      "project_test/data_prep.py",
+      "实验/data_prep.py"
+    ]
+  },
+  {
+    "archived_path": "archive/code/project_test/evaluate.py",
+    "sha256": "4e1e1e38c91ce764d44ed409eb2bb23ddd07eea2ec0e6675a6a0a8bec5ef2322",
+    "source_matches": [
+      "evaluate.py",
+      "project_test/evaluate.py",
+      "实验/evaluate.py"
+    ]
+  },
+  {
+    "archived_path": "archive/code/project_test/exp1_compare.py",
+    "sha256": "eff8baf6659ec5f55f1cfecadfc9b156f39263d64608b79d36a92f564aa9ff16",
+    "source_matches": [
+      "exp1_compare.py",
+      "project_test/exp1_compare.py",
+      "实验/exp1_compare.py"
+    ]
+  },
+  {
+    "archived_path": "archive/code/project_test/exp2_anchor.py",
+    "sha256": "4704e93c52c56e864e59c0f4279a8968d402cae5c3d4359db2e582ba281ead79",
+    "source_matches": [
+      "exp2_anchor.py",
+      "project_test/exp2_anchor.py",
+      "实验/exp2_anchor.py"
+    ]
+  },
+  {
+    "archived_path": "archive/code/project_test/exp3_perturb.py",
+    "sha256": "fb478e30e8759dbbb25f3e71f546cf22e41f0ffc8155e4153847fcde1603276f",
+    "source_matches": [
+      "exp3_perturb.py",
+      "project_test/exp3_perturb.py",
+      "实验/exp3_perturb.py"
+    ]
+  },
+  {
+    "archived_path": "archive/code/project_test/exp3_scm.py",
+    "sha256": "1dcf4de7166cba7a7378c571eec727e5558695b02ce3b20b61cabf79cf12c2df",
+    "source_matches": [
+      "project_test/exp3_scm.py"
+    ]
+  },
+  {
+    "archived_path": "archive/code/project_test/exp3c_annotate_helper.py",
+    "sha256": "7f13bbf503cf1987907e9409277ecb7a505587327e8ec0bd47372cb6ea4945aa",
+    "source_matches": [
+      "project_test/exp3c_annotate_helper.py"
+    ]
+  },
+  {
+    "archived_path": "archive/code/project_test/exp3c_merge_draft.py",
+    "sha256": "bc0e5681916c8b45d2f996d9f8e595ace995087b830026123c6651169b83c7cf",
+    "source_matches": [
+      "project_test/exp3c_merge_draft.py"
+    ]
+  },
+  {
+    "archived_path": "archive/code/project_test/exp3c_recompute.py",
+    "sha256": "f3e6e055caaa222a16d9ebf660ed213f767a74485b5956d6575b2ec0ff2f7921",
+    "source_matches": [
+      "project_test/exp3c_recompute.py"
+    ]
+  },
+  {
+    "archived_path": "archive/code/project_test/exp4_c3rd.py",
+    "sha256": "34436a6cc87b63a6d8316b0acafdbb208e45207dcc5596cff36a660e3a1cc11d",
+    "source_matches": [
+      "project_test/exp4_c3rd.py"
+    ]
+  },
+  {
+    "archived_path": "archive/code/project_test/exp4_paraphrase.py",
+    "sha256": "5de90fa4f4d7d000eae1bb19e3f862f2a69f3b7a04a41456e6cf5d31a4b7abc0",
+    "source_matches": [
+      "project_test/exp4_paraphrase.py"
+    ]
+  },
+  {
+    "archived_path": "archive/code/project_test/exp5_export_cases.py",
+    "sha256": "7acdc06358b6cb97b5b09ce9178d3e52ae10637207e967ab739a048ee0c5c19e",
+    "source_matches": [
+      "exp5_export_cases.py",
+      "project_test/exp5_export_cases.py",
+      "实验/exp5_export_cases.py"
+    ]
+  },
+  {
+    "archived_path": "archive/code/project_test/inspect_data.py",
+    "sha256": "f2b9ccf67e6cc6db207a9d75c1efe0a154c8f3b04a68dcdf1b9003649e147cb3",
+    "source_matches": [
+      "inspect_data.py",
+      "project_test/inspect_data.py",
+      "实验/inspect_data.py"
+    ]
+  },
+  {
+    "archived_path": "archive/code/project_test/requirements.txt",
+    "sha256": "a4b3616a954eea3c0e377348c0810e3480a8e2ff3c18b4013e7de58d46ce89a8",
+    "source_matches": [
+      "project_test/requirements.txt",
+      "requirements.txt",
+      "实验/requirements.txt"
+    ]
+  },
+  {
+    "archived_path": "archive/code/project_test/retrievers.py",
+    "sha256": "a0650d2456ae105222c938d5842b6276966482d02434979eef48b5cbb294508d",
+    "source_matches": [
+      "project_test/retrievers.py",
+      "retrievers.py",
+      "实验/retrievers.py"
+    ]
+  },
+  {
+    "archived_path": "archive/code/project_test/run_all.sh",
+    "sha256": "5d6da9ecf6428e67c432bbb009055813dbc400f07e69fc57a7e9ed318411f7c4",
+    "source_matches": [
+      "project_test/run_all.sh",
+      "run_all.sh",
+      "实验/run_all.sh"
+    ]
+  },
+  {
+    "archived_path": "archive/code/project_test/search_runner.py",
+    "sha256": "549bdc7ac18e9aa9363b9ca695812c1037d7842331b9716f35f65612365ae49f",
+    "source_matches": [
+      "project_test/search_runner.py",
+      "search_runner.py",
+      "实验/search_runner.py"
+    ]
+  },
+  {
+    "archived_path": "archive/code/project_test/show_context.py",
+    "sha256": "5a99daa48a1ad123a29e7f9afe8e985a1af5ae9da21b65d64f0e9fbba645e955",
+    "source_matches": [
+      "project_test/show_context.py"
+    ]
+  },
+  {
+    "archived_path": "archive/results/exp1_alpha_dev.csv",
+    "sha256": "90ca216545ffad9b0ccb4efbed38705f1176d06f5b87f70bdcbeb3346a0b3086",
+    "source_matches": [
+      "project_test/results/exp1_alpha_dev.csv",
+      "project_test/未命名/exp1_alpha_dev.csv"
+    ]
+  },
+  {
+    "archived_path": "archive/results/exp1_candidate_only.csv",
+    "sha256": "a91e18d81bb7dd1a6424cc71b5c54511a1f9046a369bbe2c2959d4a66c75d543",
+    "source_matches": [
+      "project_test/results/exp1_candidate_only.csv",
+      "project_test/未命名/exp1_candidate_only.csv"
+    ]
+  },
+  {
+    "archived_path": "archive/results/exp1_main.csv",
+    "sha256": "dc54d5a3d98f7b22c4fbf98aee3692bdbe2d59d76cac2fc141a24db0a6597c85",
+    "source_matches": [
+      "project_test/results/exp1_main.csv",
+      "project_test/未命名/exp1_main.csv"
+    ]
+  },
+  {
+    "archived_path": "archive/results/exp1_significance.csv",
+    "sha256": "68925ba305a8ffc6e341c5cae6c737bddf2220652206965820fd01fd750f121e",
+    "source_matches": [
+      "project_test/results/exp1_significance.csv",
+      "project_test/未命名/exp1_significance.csv"
+    ]
+  },
+  {
+    "archived_path": "archive/results/exp2_anchor_groups.csv",
+    "sha256": "f11bb257092604c93b292b3fbd925d380b237ca07cd82c5d92a1992afef9c8d3",
+    "source_matches": [
+      "project_test/未命名/exp2_anchor_groups.csv"
+    ]
+  },
+  {
+    "archived_path": "archive/results/exp3_perturbation.csv",
+    "sha256": "42aaa827e4bd740553ffb72e36e123554d3d1c8a69cb85d105cc3cf62095d2ef",
+    "source_matches": [
+      "project_test/未命名/exp3_perturbation.csv"
+    ]
+  },
+  {
+    "archived_path": "archive/results/exp3_ratio.csv",
+    "sha256": "034dd0602ccdbf0ead132f20b60dbeabcd3bfe29eb10b5a093c5fbdfdf7bb674",
+    "source_matches": [
+      "project_test/exp3_ratio.csv",
+      "project_test/未命名/exp3_ratio.csv"
+    ]
+  },
+  {
+    "archived_path": "archive/results/exp3b_summary.csv",
+    "sha256": "cf4d5b998a4a8fbac005e866e2516587091065833eb73f7b6847dcd1d8e8a847",
+    "source_matches": [
+      "project_test/未命名/exp3b_summary.csv"
+    ]
+  },
+  {
+    "archived_path": "archive/results/exp3c_final.csv",
+    "sha256": "8e0fdd579858617173069111cb5f63a4ed1b84de574e3e1cee227ec63b78544b",
+    "source_matches": [
+      "project_test/results/exp3c_final.csv",
+      "project_test/未命名/exp3c_final.csv"
+    ]
+  },
+  {
+    "archived_path": "archive/results/exp3c_raw.csv",
+    "sha256": "41c8190381d022c5c5b0ee634757b64b3ad04ea9e02d2fed3f12088ff23d5c63",
+    "source_matches": [
+      "project_test/未命名/exp3c_raw.csv"
+    ]
+  },
+  {
+    "archived_path": "archive/results/exp4_only_one_side.csv",
+    "sha256": "0cfe67dd322511c250d7bf889b724b2fa4913e3f9fee329c9a8b46e6d4230ce7",
+    "source_matches": [
+      "project_test/未命名/exp4_only_one_side.csv"
+    ]
+  },
+  {
+    "archived_path": "archive/results/exp4_raw.csv",
+    "sha256": "fb0028caa9c745eda72020fdb147cbb59392809f05b2a89f3df3045ca27d7f90",
+    "source_matches": [
+      "project_test/未命名/exp4_raw.csv"
+    ]
+  },
+  {
+    "archived_path": "archive/results/exp4_robust.csv",
+    "sha256": "3bd7d8174c4c49d1ef8da5172688d020dfafed99d129057eb65f8fce18489f0d",
+    "source_matches": [
+      "project_test/未命名/exp4_robust.csv"
+    ]
+  },
+  {
+    "archived_path": "archive/results/exp4_tests.csv",
+    "sha256": "3221149b674102ff2dbbd0f445bbcbd4f183338324b6b8ac55ed850807bc50e6",
+    "source_matches": [
+      "project_test/未命名/exp4_tests.csv"
+    ]
+  },
+  {
+    "archived_path": "archive/results/exp2_regression.txt",
+    "sha256": "aa1172839120390b6232444702bd25db5ebbe947ed3456eb9b7d0690ccddd0a0",
+    "source_matches": [
+      "project_test/未命名/exp2_regression.txt"
+    ]
+  }
+]

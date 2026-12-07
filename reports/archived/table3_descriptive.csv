@@ -1,0 +1,7 @@
+mode,comparison,status,recall@30,recall@100,ndcg@30
+full,bm25 minus dense,aggregate subtraction only; inference not reconstructed,13.3879169947562200,13.8290699202728400,0.1331899437590125
+full,rrf(dense+bm25) minus dense,aggregate subtraction only; inference not reconstructed,14.87910190935039700,18.3381703063193300,0.1467020689598335
+full,rrf(dense+bm25) minus bm25,aggregate subtraction only; inference not reconstructed,1.49118491459417700,4.5091003860464900,0.0135121252008210
+fact,bm25 minus dense,aggregate subtraction only; inference not reconstructed,14.56004060884522000,13.1865542995501900,0.1298475581316630
+fact,rrf(dense+bm25) minus dense,aggregate subtraction only; inference not reconstructed,16.69785240218806400,17.4389820087688800,0.1516015132778352
+fact,rrf(dense+bm25) minus bm25,aggregate subtraction only; inference not reconstructed,2.13781179334284400,4.2524277092186900,0.0217539551461722
