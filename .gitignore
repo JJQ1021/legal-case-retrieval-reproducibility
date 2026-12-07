@@ -7,7 +7,8 @@ __pycache__/
 /data/*
 !data/README.md
 /work/
-/results/
+/results/*
+!/results/reference/
 /models/
 *.pkl
 *.npy

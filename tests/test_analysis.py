@@ -38,7 +38,7 @@ class AnalysisTests(unittest.TestCase):
     def test_archive_generator(self):
         with tempfile.TemporaryDirectory() as d:
             subprocess.run([sys.executable,str(ROOT/'scripts/rebuild_tables.py'),'--output',d],check=True,capture_output=True)
-            with (Path(d)/'table3_descriptive.csv').open() as f:rows=list(csv.DictReader(f))
+            with (Path(d)/'method_differences.csv').open() as f:rows=list(csv.DictReader(f))
             self.assertAlmostEqual(float(rows[0]['recall@30']),13.38791699475622)
             self.assertAlmostEqual(float(rows[2]['recall@100']),4.50910038604649)
 
