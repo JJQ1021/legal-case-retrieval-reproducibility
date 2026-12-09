@@ -2,7 +2,7 @@
 
 Use LeCaRD v1 from the [authors' repository](https://github.com/myx666/LeCaRD). Record the dataset commit and checksums of the acquired files. LeCaRDv2 is a different dataset and should be evaluated as a separate experimental condition.
 
-Extract `data/candidates/candidates1.zip` and `candidates2.zip` according to the authors' instructions. The resulting layout should be:
+Extract `data/candidates/candidates1.zip` and `candidates2.zip` inside `data/candidates/`. Depending on the archive version, `candidates2.zip` may extract into a nested folder such as `similar_case/candidates2/`; move its query folders up so that every query folder sits directly under `candidates/`. Five query identifiers are negative numbers (`-1071`, `-3859`, `-5180`, `-743`, `-991`); shell commands that list or loop over these folders should use `--` or `find` so that the names are not read as options. After extraction there should be 107 query folders, each containing 100 candidate files. The resulting layout should be:
 
 ```text
 LeCaRD/data/

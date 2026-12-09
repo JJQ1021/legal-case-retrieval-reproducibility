@@ -1,0 +1,12 @@
+{
+  "mode": "full",
+  "query_set": "all",
+  "n_queries_scanned": 107,
+  "top_k": 30,
+  "rules": {
+    "金额": "first amount x10 vs x1.1",
+    "伤情": "轻伤二级->重伤二级 vs ->轻伤一级",
+    "血液酒精": "all BAC ->60 vs x0.8",
+    "日期": "first YYYY年M月, month+1 (12->11)"
+  }
+}

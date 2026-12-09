@@ -1,0 +1,8 @@
+{
+  "missing_candidate_queries": [],
+  "empty_after_filter": [],
+  "n_queries": 107,
+  "n_corpus": 9088,
+  "fact_fallback_count": 33,
+  "seed": 42
+}
